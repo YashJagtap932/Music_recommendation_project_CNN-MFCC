@@ -1,0 +1,20 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Large music datasets
+fma_small/
+fma_medium/
+fma_metadata/
+songs/
+query/
+
+# Generated machine learning files
+*.npy
+*.pth
+*.pt
+*.pkl
+*.joblib
